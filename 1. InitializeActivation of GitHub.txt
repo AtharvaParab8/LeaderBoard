@@ -1,0 +1,12 @@
+1. Initialize/Activation of GitHub:
+	git init command
+
+2. Status to track files
+	git status:
+		Red:- Not found by git
+
+3. To add files in git
+	To add all files: git add .
+	To add selected files: git add fname.txt
+
+4.
